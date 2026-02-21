@@ -1,0 +1,59 @@
+{
+  "name": "lexical-datagrid-plugin",
+  "version": "0.1.0",
+  "description": "A Lexical plugin for embedding interactive data grid/spreadsheet components using jspreadsheet",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "lexical",
+    "plugin",
+    "datagrid",
+    "spreadsheet",
+    "table",
+    "jspreadsheet",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@lexical/react": "^0.38.0",
+    "@lexical/utils": "^0.38.0",
+    "lexical": "^0.38.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "@jspreadsheet-ce/react": "^5.0.2",
+    "jspreadsheet-ce": "^5.0.4",
+    "jsuites": "^6.0.1"
+  },
+  "devDependencies": {
+    "@lexical/react": "^0.38.2",
+    "@lexical/utils": "^0.38.2",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "lexical": "^0.38.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tsup": "^8.3.5",
+    "typescript": "~5.9.3"
+  }
+}
