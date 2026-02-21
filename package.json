@@ -1,6 +1,6 @@
 {
   "name": "lexical-datagrid-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A Lexical plugin for embedding interactive data grid/spreadsheet components using jspreadsheet",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -30,8 +30,12 @@
     "jspreadsheet",
     "react"
   ],
-  "author": "",
+  "author": "Nguyen Quang Huy",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/levi218/lexical-datagrid-plugin.git"
+  },
   "peerDependencies": {
     "@lexical/react": "^0.38.0",
     "@lexical/utils": "^0.38.0",
