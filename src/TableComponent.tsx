@@ -11,6 +11,7 @@ interface TableComponentProps {
 
 const TableComponent = ({ nodeKey, tableData }: TableComponentProps) => {
   const [editor] = useLexicalComposerContext();
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const spreadsheetRef = useRef<any[] | null>(null);
 
   // Parse the table data - memoize to avoid re-parsing on every render
